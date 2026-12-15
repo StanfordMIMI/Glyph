@@ -155,3 +155,9 @@ visualization do not require an LLM key.
 
 [Documentation](https://github.com/StanfordMIMI/Glyph/blob/main/docs/README.md) · [Agent harnesses](https://github.com/StanfordMIMI/Glyph/blob/main/docs/literature.md) ·
 [Remote HTML viewing](https://github.com/StanfordMIMI/Glyph/blob/main/docs/html_explorer.md)
+
+## License
+
+Glyph's software and documentation are released under the [MIT License](https://github.com/StanfordMIMI/Glyph/blob/main/LICENSE), which permits commercial use, modification and redistribution subject to its terms.
+
+The [pretrained Glyph SAE model release](https://huggingface.co/RobbieHolland/Glyph-research) is also licensed under MIT. Third-party foundation models and linked datasets retain their own licences and access terms. The software licence does not grant rights to clinical source data, study-level data or association datasets.
